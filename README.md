@@ -28,8 +28,9 @@ TechPath is a full-stack educational platform designed to guide AI engineering s
 
 ## Contributors
 
-- [Yash Arjun Bilange](https://github.com/YashArjunBilange) — project collaborator and repository owner.
+- [Yash Arjun Bilange](https://github.com/YashArjunBilange) — database development, deployment and repository ownership.
 - [Tejas Choudhar](https://github.com/Tejaz-ai) — major frontend development contribution and backend development.
+- [Abhishek Chavan](https://github.com/AbhishekChavan19) — website layout planning.
 
 ## Local development
 
